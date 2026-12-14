@@ -5,5 +5,7 @@ Google prende **nome del sito** (dati strutturati `WebSite`) e **icona** dalla r
 dalla sottocartella `/CantaCard/`. Qui stanno anche `robots.txt` (letto solo nella radice) e, in
 futuro, `/.well-known/assetlinks.json` per gli App Link verificati.
 
+La sottopagina `/apps/` elenca le app e dove scaricarle (indicizzata, in `sitemap.xml`).
+
 Pubblicata con GitHub Pages dal branch `main`, cartella radice. Icone ricavate da `docs/logo.svg` di
 CantaCard su fondo `#0F766E`.

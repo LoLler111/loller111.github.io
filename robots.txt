@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://loller111.github.io/sitemap.xml
 Sitemap: https://loller111.github.io/CantaCard/sitemap.xml
